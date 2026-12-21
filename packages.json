@@ -631,11 +631,6 @@
                          "tab":  "Prefabs"
                      },
                      {
-                         "name":  "Blood Tea Coffin",
-                         "file":  "11066 Blood Tea coffin.unitypackage",
-                         "tab":  "Prefabs"
-                     },
-                     {
                          "name":  "Official VRChat Tall Gray Avatar",
                          "file":  "6231 Official VRChat Tall Gray Avatar.unitypackage",
                          "tab":  "Prefabs"
@@ -683,11 +678,6 @@
                      {
                          "name":  "Blunt",
                          "file":  "blunt.unitypackage",
-                         "tab":  "Prefabs"
-                     },
-                     {
-                         "name":  "Ballclapper v1",
-                         "file":  "ballclapper_v1.unitypackage",
                          "tab":  "Prefabs"
                      }
                  ]
