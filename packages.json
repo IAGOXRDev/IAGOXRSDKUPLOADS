@@ -1,0 +1,694 @@
+{
+    "packages":  [
+                     {
+                         "name":  "Poiyomi Pro 9.3.52",
+                         "file":  "Pro_9.3.52.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Poiyomi 9.3.11",
+                         "file":  "Poiyomi 9.3.11.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Lil Toon",
+                         "file":  "Lil Toon.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Mochie Shader",
+                         "file":  "Mochie Shader.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Rero Standard",
+                         "file":  "Rero Standard.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Dope Toon",
+                         "file":  "Dope Toon.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Leviant Toon",
+                         "file":  "Leviant Toon.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Leviant Uber Shader",
+                         "file":  "Levant Uber Shader.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "GogoLoco 1.8.6",
+                         "file":  "GogoLoco 1.8.6.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "GoGoLoco NSFW Version",
+                         "file":  "GoGoLoco Nsfw Version.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Better Locomotion v1.4.0.3 (Quest)",
+                         "file":  "10902 Better Locomotion V1403 Quest Friendly Version.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "AV3 Emulator",
+                         "file":  "AV3 Emulator.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Gesture Manager 3.9.3",
+                         "file":  "GestureManager3.9.3.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "VRLabs AV3 Manager 2.0.33",
+                         "file":  "dev.vrlabs.av3manager-2.0.33.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "VRCFury",
+                         "file":  "VRCFury.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "(VRCFury) LMS v1.4.1",
+                         "file":  "(VRCFury) LMS v1.4.1.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "PCS 1.9.2",
+                         "file":  "PCS 1.9.2.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "SPS Configurator",
+                         "file":  "SPS Configureator.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Raliv DPS v1.31.2",
+                         "file":  "ralivdynamicpenetrationsystemv1_31_2.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Pumkin\u0027s Avatar Tools",
+                         "file":  "Pumkins AT.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "AudioLink 2.0.0",
+                         "file":  "com.llealloo.audiolink-2.0.0.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "FACS Utilities 24.05.03",
+                         "file":  "FACS.Utilities.24.05.03.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "FBX Exporter",
+                         "file":  "FBX Exporter.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "VRM 0.128.1",
+                         "file":  "VRM-0.128.1_c0c7.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Post Processing",
+                         "file":  "Post Processing.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "All Important Dope Shaders",
+                         "file":  "All_Important_Dope_Shaders_.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Most of Leviant Stuff",
+                         "file":  "Most of Leviant Stuff.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Most of Sunny Shaders",
+                         "file":  "Most of Sunny Shaders.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Dope Metallic",
+                         "file":  "Dope  metallic.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Dope Shader 2.3.5",
+                         "file":  "[Doppelganger] Patreon Dope Shader 2.3.5(1).unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Anime Stylized Eyes",
+                         "file":  "Doppelganger_Anime_Stylized_Eyes_1.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Distortion Wave 3D",
+                         "file":  "Doppelganger_Distortion_Wave_3D_1.1.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Fractal Pyramid",
+                         "file":  "Doppelganger_Fractal_Pyramid.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Cyber Eye Shader",
+                         "file":  "Doppelganger_Patreon_June_Cyber_Eye_Shader.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Lightning Strikes",
+                         "file":  "Doppelganger_Patreon_Lightning_Strikes.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Phantomhive Eye Shader",
+                         "file":  "Doppelganger_Patreon_Phantomhive_Eye_Shader.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger Raiden Elemental Burst",
+                         "file":  "Doppelganger_Raiden_Elemental_Burst_1.0.0 (1).unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Doppelganger The Eye v1.0",
+                         "file":  "Doppelganger_The_Eye_v1.0.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Crystal Shader",
+                         "file":  "Crystal Shader.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "VHS Shader (GIF)",
+                         "file":  "5628 VHS Shader For Glasses or anything else GIF Function.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "SendoLS Toon Beta v11",
+                         "file":  "5540 Shader SendoLS Toon Beta v11 Public.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Nice Flame Shader (SendoLS)",
+                         "file":  "8171_nice_flame_shader_by_sendols.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Holo Scanner Shader v1.4.2",
+                         "file":  "Holo_Scanner_Shader_v1.4.2.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Hypno Eyes v2.6.0",
+                         "file":  "hypno-eyes-v2_6_0_1-221124-1.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Nek0\u0027s Eye Shader v7",
+                         "file":  "nek0s_payed_eye_shader_v7.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Zekk\u0027s Audiowave Eye Shader 1.1",
+                         "file":  "Zekk\u0027sAudiowaveEyeShader1.1.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "RollTheRed Fire Shader",
+                         "file":  "rollthered-fire-shader.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "ValueFactory Goo Shader v1.2",
+                         "file":  "valuefactory-goo-shader-v1_2-221021-1.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Sprite Shaders Ultimate v6.4",
+                         "file":  "vrmodels_store_sprite-shaders-ultimate_v6_4.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Nextrix Uber",
+                         "file":  "Nextrix Uber.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Nextrix Grid",
+                         "file":  "NextrixGrid.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Neon Shaders",
+                         "file":  "Neon Shaders.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Komo Shaders",
+                         "file":  "Komo Shaders.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Temmie Shader",
+                         "file":  "Temmie_Shader.unitypackage",
+                         "tab":  "Essentials"
+                     },
+                     {
+                         "name":  "Luka Mega",
+                         "file":  "Luka Mega.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Luka June5",
+                         "file":  "vrmodels_store_june5_luka8375.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "DocMe Amazing",
+                         "file":  "DocMe Amazing.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "DocMe Beautiful",
+                         "file":  "DocMe Beautiful.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Dope 2.3.1",
+                         "file":  "Dope 2.3.1.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Epical 2.7",
+                         "file":  "Epical 2.7.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Epical 2.8.3",
+                         "file":  "ScreenFX_Epical_2.8.3.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Mochie Screen FX v1.5",
+                         "file":  "Mochie_Sreen_FX_15_Latest.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "BloodTea\u0027s BlurShader",
+                         "file":  "BloodTea\u0027s BlurShader.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "BarRollFX v0.2",
+                         "file":  "BarRollFX v0.2.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "BarsFX v0.4",
+                         "file":  "BarsFX_v0.4 (1).unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "CapCut FilmReel",
+                         "file":  "CapCut-FilmReel (1).unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Dope Screen Cutter",
+                         "file":  "Dope_Screen_cutter.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "FusionVFX 3.0",
+                         "file":  "FusionVFX3.0.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Lad ScreenSpace Shader Edit",
+                         "file":  "Lad ScreenSpace Shader Edit.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Lev SSVFX",
+                         "file":  "Lev_SSVFX.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "NoelSS",
+                         "file":  "NoelSS.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "OnnxFX v0.52",
+                         "file":  "OnnxFX v0.52.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "OnnxFX Outline+ v0.1.0",
+                         "file":  "OnnxFX Outline+ v0.1.0.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "OpticalStream With Vignette",
+                         "file":  "OpticalStreamWithVignette.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "SSE 1.8.6",
+                         "file":  "SSE1.8.6_1.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "SSVFX 50 Images",
+                         "file":  "SSVFX 50 Images.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "TensorFX v0.1.0",
+                         "file":  "TensorFX v0.1.0(1).unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "DXOverlay v1.1.0",
+                         "file":  "vrmodels_store_dxoverlay-v1_1_0.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Ovis ScreenFX",
+                         "file":  "vrmodels_store_ovis.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "90Hz Equation Shader v22",
+                         "file":  "90hz-equation-shader-v22.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "DocMe Equation Shader",
+                         "file":  "DocMe_Equation_Shader-2.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "Kyran Equation Shader v10",
+                         "file":  "7022 Kyran Equation Shader v10.unitypackage",
+                         "tab":  "ScreenFX"
+                     },
+                     {
+                         "name":  "BetterKeyframing",
+                         "file":  "BetterKeyframing.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Mesh OV",
+                         "file":  "Mesh OV.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Quick Toggle",
+                         "file":  "Quick Toggle.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "World Constraints",
+                         "file":  "World Constraints.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Animation Hierarchy Editor 1.0.1",
+                         "file":  "AnimationHierarchyEditor_v1.0.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Animation Repathing 1.0.3",
+                         "file":  "animationrepathing_v1.0.3.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Avatar Component Duplicator",
+                         "file":  "Avatar Component Duplicator v1.0.0.10.24 by Kokos.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Avatar Reset",
+                         "file":  "Avatar Reset.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Avatar Accessory Tools 1.0.1",
+                         "file":  "avataraccessorytools-1_0_1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "AwoGuard",
+                         "file":  "awoguard.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "BlendTree Builder 0.8.1",
+                         "file":  "BlendTreeBuilder_v0.8.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "CameraPath 1.0.0",
+                         "file":  "CameraPath 1.0.0.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "CameraUtility 1.0.1",
+                         "file":  "CameraUtility_v1.0.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Controller Cleaner 1.0.1",
+                         "file":  "ControllerCleaner_v1.0.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Curve Master v1.1.2",
+                         "file":  "Curve Master v1.1.2.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Kuikomi ShapeMaker 1.1.7",
+                         "file":  "KuikomiShapeMaker_v1.1.7.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "LimbControl v1.1.2",
+                         "file":  "LimbControl_v1.1.2.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "LiveLink 1.0.0",
+                         "file":  "LiveLink 1.0.0.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "MACS 1.6.16 (VRC)",
+                         "file":  "MACS 1.6.16 (VRC).unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "MeshSplitter 1.0.0",
+                         "file":  "MeshSplitter-1.0.0.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Motion Path Animation Editor 2.2.1",
+                         "file":  "Motion Path Animation Editor v2.2.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Multi-Anim Loop Toggle v1.1",
+                         "file":  "Multi-Anim Loop Toggle V1.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "NoAutoGame 1.1.0",
+                         "file":  "NoAutoGame_v1.1.0.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Razgriz RATS 1.1.4",
+                         "file":  "one.razgriz.rats-1.1.4.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Polygon Counter 0.5",
+                         "file":  "PolygonCounter0_5.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "PolyTool v1.8.5",
+                         "file":  "polytool_v1_8_5_personal_use.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "ReplaceMotion 1.0.1",
+                         "file":  "ReplaceMotion_v1.0.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Safe Import 1.1",
+                         "file":  "safe_import_v1_1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Text2Texture 1.0.2",
+                         "file":  "Text2Texture_v1.0.2.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Texture Array v0.1.1",
+                         "file":  "Texture Array v0.1.1.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "TextureUtility 1.1.0",
+                         "file":  "TextureUtility_v1.1.0.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "ToggleAssistant 0.12.0",
+                         "file":  "ToggleAssistant-0.12.0.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Zekk\u0027s Afterimages Installer",
+                         "file":  "vrmodels_store_zekksafterimagesinstallscript1_0.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "VFX Texture Maker",
+                         "file":  "10364 VFX Texture Maker.unitypackage",
+                         "tab":  "Scripts"
+                     },
+                     {
+                         "name":  "Desktop 3rd Person",
+                         "file":  "10867 Desktop 3rd Person .unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Night Vision \u0026 Thermal Prefab",
+                         "file":  "7612 Night Vision and Thermal Prefab.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "World Mirror",
+                         "file":  "world_mirror.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "BreastPhysics++ v3.9.0",
+                         "file":  "BreastPhysics++_v3.9.0.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "DexCloneSystem RC3.4.3",
+                         "file":  "DexCloneSystemRC3.4.3.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "OnBeat V2",
+                         "file":  "OnBeatV2.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Ybot",
+                         "file":  "Ybot.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Stickman Tuxedo",
+                         "file":  "10532 Stickman Tuxedo.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Custom Shader HammerAxe",
+                         "file":  "10572 Custom Shader HammerAxe  20.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "RTX 4090Ti",
+                         "file":  "10853 RTX 4090TI.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Blood Tea Coffin",
+                         "file":  "11066 Blood Tea coffin.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Official VRChat Tall Gray Avatar",
+                         "file":  "6231 Official VRChat Tall Gray Avatar.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Drippy Robot",
+                         "file":  "8511 Drippy robot .unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Epic Laser",
+                         "file":  "Epic_laser.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Hour Glass",
+                         "file":  "Hour_Glass.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "HyperX Revolver",
+                         "file":  "Public HyperX Revolver.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Wireframe Xray (Head)",
+                         "file":  "Wireframe_Xray_By_Dustie_Place_on_Head.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Particle Guns",
+                         "file":  "YeenXRs Particle Guns.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Small LaserPack",
+                         "file":  "YeenXRs Small LaserPack.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Shotgun",
+                         "file":  "YeenXRs shotgun.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Blunt",
+                         "file":  "blunt.unitypackage",
+                         "tab":  "Prefabs"
+                     },
+                     {
+                         "name":  "Ballclapper v1",
+                         "file":  "ballclapper_v1.unitypackage",
+                         "tab":  "Prefabs"
+                     }
+                 ]
+}
